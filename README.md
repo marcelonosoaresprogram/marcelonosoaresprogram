@@ -15,7 +15,7 @@
 
   <!-- Badges Neon -->
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-FF007F?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-00FFFF?style=for-the-badge&logo=python&logoColor=black" />
+  <img src="https://img.shields.io/badge/O%20que%20precisar-00FFFF?style=for-the-badge&logo=python&logoColor=black" />
   <img src="https://img.shields.io/badge/Machine%20Learning-FF007F?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   
   

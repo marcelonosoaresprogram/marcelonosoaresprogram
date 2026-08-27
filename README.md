@@ -1,7 +1,7 @@
 <div align="center">
   
   <!-- Texto Principal Animado -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=1000&color=FF007F&center=true&vCenter=true&width=500&lines=I+DRIVE.;That's+what+I+do." alt="I DRIVE." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=1000&color=FF007F&center=true&vCenter=true&width=500&lines=I+DRIVE." alt="I DRIVE." />
 
   <br/>
 

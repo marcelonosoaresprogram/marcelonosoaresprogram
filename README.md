@@ -6,7 +6,8 @@
   <br/>
 
   <!-- GIF do Ryan Gosling e Joi (Blade Runner 2049) -->
-  <img src="https://media.giphy.com/media/A2hOctHBUBvbe1WnVO/giphy.gif" width="100%" max-width="600px" style="border-radius: 8px; border: 2px solid #FF007F;" alt="Blade Runner 2049" />
+   <!-- GIF do Ryan Gosling e Joi (Blade Runner 2049) -->
+  <img src="205430.gif" width="100%" max-width="600px" style="border-radius: 8px; border: 2px solid #FF007F;" alt="Blade Runner 2049" />
 
   <br/><br/>
 

@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
+  
+  <!-- Texto Principal Animado -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=1000&color=FF007F&center=true&vCenter=true&width=500&lines=I+DRIVE.;That's+what+I+do." alt="I DRIVE." />
 
-<!--
-**marcelonosoaresprogram/marcelonosoaresprogram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <br/>
 
-Here are some ideas to get you started:
+  <!-- GIF do Ryan Gosling e Joi (Blade Runner 2049) -->
+  <img src="https://media.giphy.com/media/A2hOctHBUBvbe1WnVO/giphy.gif" width="100%" max-width="600px" style="border-radius: 8px; border: 2px solid #FF007F;" alt="Blade Runner 2049" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <br/><br/>
+
+  ---
+
+  <!-- Badges Neon -->
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-FF007F?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-00FFFF?style=for-the-badge&logo=python&logoColor=black" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF007F?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  
+  
+
+</div>
+
+<br/>
+
+```typescript
+dev = {
+    "name": "Marcelo Soares",
+    "role": "AI & Software Engineer"
+}
+```
+
+<br/>
